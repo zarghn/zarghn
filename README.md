@@ -4,15 +4,14 @@
 
 <br/>
 
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3200&pause=1100&color=C0392B&background=00000000&center=true&vCenter=true&width=760&height=40&lines=%3E+design.exe+--mode%3Ddeveloper;%3E+no+templates.+no+copy-paste.;%3E+pixels+are+just+doodles+with+rules;%3E+404%3A+boring+design+not+found;%3E+status%3A+building+something+worth+looking+at" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3200&pause=1100&color=C0392B&background=00000000&center=true&vCenter=true&width=760&height=40&lines=%3E+fullstack.exe+--mode%3Dengineering;%3E+design+meets+engineering;%3E+building+products%2C+not+just+interfaces;%3E+from+pixels+to+production;%3E+status%3A+shipping+something+worth+building" alt="typing" />
 
 <br/>
 
 [![Telegram](https://img.shields.io/badge/TELEGRAM-0d0d0d?style=flat-square&logo=telegram&logoColor=c0392b&labelColor=0d0d0d&color=c0392b)](https://t.me/zar_ghn1)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0d0d0d?style=flat-square&logo=linkedin&logoColor=c0392b&labelColor=0d0d0d&color=c0392b)](https://www.linkedin.com/in/zarghn)
 [![TikTok](https://img.shields.io/badge/TIKTOK-0d0d0d?style=flat-square&logo=tiktok&logoColor=c0392b&labelColor=0d0d0d&color=c0392b)](https://www.tiktok.com/@zar_ghn)
-[![Pinterest](https://img.shields.io/badge/PINTEREST-0d0d0d?style=flat-square&logo=pinterest&logoColor=c0392b&labelColor=0d0d0d&color=c0392b)](https://www.pinterest.com/YOUR-PINTEREST)
+[![GitHub](https://img.shields.io/badge/GITHUB-0d0d0d?style=flat-square&logo=github&logoColor=c0392b&labelColor=0d0d0d&color=c0392b)](https://github.com/zarghn)
 
 </div>
 
@@ -22,24 +21,30 @@
 
 ```bash
 $ whoami
-> zahra qorbany — a designer who ships code
+> zahra qorbany — full-stack software developer
 
 $ cat ./origin
-> graphic design  →  front-end engineering
+> computer engineering × artificial intelligence
+> digital products × software engineering
 
 $ cat ./now.json
 {
-  "learning":  ["TypeScript", "Next.js"],
-  "obsessed":  ["spacing", "type", "tiny interactions"],
-  "based_in":  "Iran",
-  "status":    "open to interesting work"
+  "role":       "Full-Stack Software Developer",
+  "experience": "3 years in web development",
+  "background": "Computer Engineering — AI",
+  "specialty":  ["React", "Next.js", "PHP", "TypeScript"],
+  "creative":   ["UI/UX", "3D", "Motion", "Visual Design"],
+  "based_in":   "Iran",
+  "status":     "open to remote opportunities"
 }
 
-$ ./start --mode=creative
-[ OK ] sketchbook loaded
+$ ./start --mode=engineering
+[ OK ] frontend architecture loaded
+[ OK ] backend logic initialized
+[ OK ] database connected
 [ OK ] design system mounted
-[ OK ] coffee level: critical
-[ OK ] bugs converted to features
+[ OK ] creative thinking enabled
+[ OK ] ready to ship
 ```
 
 ---
@@ -52,10 +57,11 @@ $ ./start --mode=creative
 
 <h4>THE DESIGNER</h4>
 <sub>
-grid & rhythm<br/>
-type with attitude<br/>
-color with intent<br/>
-pencil → pixels<br/>
+5 years in digital products<br/>
+visual identity & branding<br/>
+UX & interface design<br/>
+typography & visual systems<br/>
+ideas → interfaces<br/>
 </sub>
 
 </td>
@@ -66,33 +72,35 @@ pencil → pixels<br/>
 </td>
 <td width="34%" valign="top" align="left">
 
-<h4>THE DEVELOPER</h4>
+<h4>THE ENGINEER</h4>
 <sub>
-components that scale<br/>
-clean, readable code<br/>
-performance that matters<br/>
-pixels → production<br/>
+frontend architecture<br/>
+backend development<br/>
+database integration<br/>
+API-driven applications<br/>
+interfaces → production<br/>
 </sub>
 
 </td>
 </tr>
 </table>
 
-<div align="center"><sub>one brain · two hemispheres · zero handoff friction</sub></div>
+<div align="center"><sub>one brain · two disciplines · zero handoff friction</sub></div>
 
 ---
 
 ## `03` &nbsp;/&nbsp; MANIFESTO
 
 ```diff
-- templates
-- copy-paste components
-- default blue buttons
-- "good enough" spacing
-+ interfaces drawn before they're coded
-+ every pixel has a reason
-+ design and code that respect each other
-+ things that look good AND work well
+- interfaces without purpose
+- code without structure
+- unnecessary complexity
+- design disconnected from engineering
++ products built around real user needs
++ maintainable and scalable architecture
++ clean interfaces backed by solid logic
++ engineering with a creative perspective
++ performance that matters
 ```
 
 ---
@@ -101,13 +109,13 @@ pixels → production<br/>
 
 <div align="center">
 
-![SKETCH](https://img.shields.io/badge/SKETCH-0d0d0d?style=for-the-badge&labelColor=0d0d0d&color=0d0d0d&logoColor=c0392b)
+![DISCOVER](https://img.shields.io/badge/DISCOVER-0d0d0d?style=for-the-badge&labelColor=0d0d0d&color=0d0d0d)
 ![›](https://img.shields.io/badge/›-0d0d0d?style=for-the-badge&labelColor=0d0d0d&color=0d0d0d)
-![WIREFRAME](https://img.shields.io/badge/WIREFRAME-0d0d0d?style=for-the-badge&labelColor=0d0d0d&color=0d0d0d)
+![ARCHITECT](https://img.shields.io/badge/ARCHITECT-0d0d0d?style=for-the-badge&labelColor=0d0d0d&color=0d0d0d)
 ![›](https://img.shields.io/badge/›-0d0d0d?style=for-the-badge&labelColor=0d0d0d&color=0d0d0d)
 ![DESIGN](https://img.shields.io/badge/DESIGN-0d0d0d?style=for-the-badge&labelColor=0d0d0d&color=0d0d0d)
 ![›](https://img.shields.io/badge/›-0d0d0d?style=for-the-badge&labelColor=0d0d0d&color=0d0d0d)
-![CODE](https://img.shields.io/badge/CODE-c0392b?style=for-the-badge&labelColor=c0392b&color=c0392b)
+![DEVELOP](https://img.shields.io/badge/DEVELOP-c0392b?style=for-the-badge&labelColor=c0392b&color=c0392b)
 ![›](https://img.shields.io/badge/›-0d0d0d?style=for-the-badge&labelColor=0d0d0d&color=0d0d0d)
 ![SHIP](https://img.shields.io/badge/SHIP-c0392b?style=for-the-badge&labelColor=c0392b&color=c0392b)
 
@@ -136,9 +144,33 @@ pixels → production<br/>
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-0d0d0d?style=flat-square&logo=javascript&logoColor=c0392b)
 ![TypeScript](https://img.shields.io/badge/TypeScript-0d0d0d?style=flat-square&logo=typescript&logoColor=c0392b)
-![C++](https://img.shields.io/badge/C++-0d0d0d?style=flat-square&logo=cplusplus&logoColor=c0392b)
-![Java](https://img.shields.io/badge/Java-0d0d0d?style=flat-square&logo=openjdk&logoColor=c0392b)
+![PHP](https://img.shields.io/badge/PHP-0d0d0d?style=flat-square&logo=php&logoColor=c0392b)
+![Python](https://img.shields.io/badge/Python-0d0d0d?style=flat-square&logo=python&logoColor=c0392b)
+![SQL](https://img.shields.io/badge/SQL-0d0d0d?style=flat-square&logo=postgresql&logoColor=c0392b)
+![GraphQL](https://img.shields.io/badge/GraphQL-0d0d0d?style=flat-square&logo=graphql&logoColor=c0392b)
+
+</td>
+</tr>
+<tr>
+<td><sub><b>BACKEND</b></sub></td>
+<td>
+
+![Node.js](https://img.shields.io/badge/Node.js-0d0d0d?style=flat-square&logo=nodedotjs&logoColor=c0392b)
+![Express](https://img.shields.io/badge/Express-0d0d0d?style=flat-square&logo=express&logoColor=c0392b)
+![NestJS](https://img.shields.io/badge/NestJS-0d0d0d?style=flat-square&logo=nestjs&logoColor=c0392b)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d0d0d?style=flat-square&logo=postgresql&logoColor=c0392b)
 ![MySQL](https://img.shields.io/badge/MySQL-0d0d0d?style=flat-square&logo=mysql&logoColor=c0392b)
+
+</td>
+</tr>
+<tr>
+<td><sub><b>CREATIVE TECH</b></sub></td>
+<td>
+
+![Three.js](https://img.shields.io/badge/Three.js-0d0d0d?style=flat-square&logo=threedotjs&logoColor=c0392b)
+![GSAP](https://img.shields.io/badge/GSAP-0d0d0d?style=flat-square&logo=greensock&logoColor=c0392b)
+![Lenis](https://img.shields.io/badge/Lenis-0d0d0d?style=flat-square&logoColor=c0392b)
+![Blender](https://img.shields.io/badge/Blender-0d0d0d?style=flat-square&logo=blender&logoColor=c0392b)
 
 </td>
 </tr>
@@ -149,7 +181,6 @@ pixels → production<br/>
 ![Figma](https://img.shields.io/badge/Figma-0d0d0d?style=flat-square&logo=figma&logoColor=c0392b)
 ![Illustrator](https://img.shields.io/badge/Illustrator-0d0d0d?style=flat-square&logo=adobeillustrator&logoColor=c0392b)
 ![Photoshop](https://img.shields.io/badge/Photoshop-0d0d0d?style=flat-square&logo=adobephotoshop&logoColor=c0392b)
-![Procreate](https://img.shields.io/badge/Procreate-0d0d0d?style=flat-square&logoColor=c0392b)
 
 </td>
 </tr>
@@ -159,6 +190,10 @@ pixels → production<br/>
 
 ![Git](https://img.shields.io/badge/Git-0d0d0d?style=flat-square&logo=git&logoColor=c0392b)
 ![GitHub](https://img.shields.io/badge/GitHub-0d0d0d?style=flat-square&logo=github&logoColor=c0392b)
+![Docker](https://img.shields.io/badge/Docker-0d0d0d?style=flat-square&logo=docker&logoColor=c0392b)
+![Postman](https://img.shields.io/badge/Postman-0d0d0d?style=flat-square&logo=postman&logoColor=c0392b)
+![Vite](https://img.shields.io/badge/Vite-0d0d0d?style=flat-square&logo=vite&logoColor=c0392b)
+![cPanel](https://img.shields.io/badge/cPanel-0d0d0d?style=flat-square&logo=cpanel&logoColor=c0392b)
 
 </td>
 </tr>
@@ -166,7 +201,37 @@ pixels → production<br/>
 
 ---
 
-## `06` &nbsp;/&nbsp; SIGNAL
+## `06` &nbsp;/&nbsp; ENGINEERING PRINCIPLES
+
+```yaml
+engineering:
+  fundamentals:
+    - Data Structures & Algorithms
+    - Object-Oriented Programming
+    - SOLID Principles
+    - Design Patterns
+
+  architecture:
+    - Clean Architecture
+    - Component-Based Architecture
+    - REST API Design
+
+  practices:
+    - Debugging
+    - Testing
+    - Responsive Development
+    - Database Integration
+
+  mindset:
+    - Maintainability
+    - Performance
+    - User-Centered Thinking
+    - Continuous Learning
+```
+
+---
+
+## `07` &nbsp;/&nbsp; SIGNAL
 
 <div align="center">
 
@@ -186,7 +251,7 @@ pixels → production<br/>
 <div align="center">
 
 > *Design is the silent ambassador of your code.*
->
+
 > <sub>— Z. QORBANY</sub>
 
 <br/>
@@ -198,11 +263,9 @@ $ _
 ```
 
 </div>
->
-> <sub>— Z. QORBANY</sub>
 
 <br/>
 
-<sub>◼ &nbsp; built by hand, drawn by hand &nbsp; ◼</sub>
-
+<div align="center">
+<sub>◼ &nbsp; engineered with logic · designed with intent &nbsp; ◼</sub>
 </div>
