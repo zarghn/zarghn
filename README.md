@@ -228,7 +228,81 @@ engineering:
     - User-Centered Thinking
     - Continuous Learning
 ```
+---
 
+## `07` &nbsp;/&nbsp; AI ENGINEERING
+
+<table>
+<tr>
+<td width="140"><sub><b>LLM SYSTEMS</b></sub></td>
+<td>
+
+![LLM](https://img.shields.io/badge/LLM_Applications-0d0d0d?style=flat-square&logoColor=c0392b)
+![OpenAI](https://img.shields.io/badge/LLM_APIs-0d0d0d?style=flat-square&logo=openai&logoColor=c0392b)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-0d0d0d?style=flat-square&logoColor=c0392b)
+
+</td>
+</tr>
+<tr>
+<td><sub><b>AGENT SYSTEMS</b></sub></td>
+<td>
+
+![AI Agents](https://img.shields.io/badge/AI_Agents-0d0d0d?style=flat-square&logoColor=c0392b)
+![MCP](https://img.shields.io/badge/MCP-0d0d0d?style=flat-square&logoColor=c0392b)
+![Tool Calling](https://img.shields.io/badge/Tool_Calling-0d0d0d?style=flat-square&logoColor=c0392b)
+
+</td>
+</tr>
+<tr>
+<td><sub><b>RETRIEVAL</b></sub></td>
+<td>
+
+![RAG](https://img.shields.io/badge/RAG-0d0d0d?style=flat-square&logoColor=c0392b)
+![Embeddings](https://img.shields.io/badge/Embeddings-0d0d0d?style=flat-square&logoColor=c0392b)
+![Vector Search](https://img.shields.io/badge/Vector_Search-0d0d0d?style=flat-square&logoColor=c0392b)
+
+</td>
+</tr>
+<tr>
+<td><sub><b>EVALUATION</b></sub></td>
+<td>
+
+![LLM Evaluation](https://img.shields.io/badge/LLM_Evaluation-0d0d0d?style=flat-square&logoColor=c0392b)
+![Observability](https://img.shields.io/badge/Observability-0d0d0d?style=flat-square&logoColor=c0392b)
+![Testing](https://img.shields.io/badge/AI_Testing-0d0d0d?style=flat-square&logoColor=c0392b)
+
+</td>
+</tr>
+</table>
+
+```yaml
+ai_engineering:
+  llm_applications:
+    - LLM API Integration
+    - Structured Outputs
+    - Function & Tool Calling
+    - Context Engineering
+
+  agentic_systems:
+    - AI Agent Architecture
+    - Agent Orchestration
+    - MCP Integration
+    - Human-in-the-loop Workflows
+
+  retrieval:
+    - Retrieval-Augmented Generation
+    - Embeddings
+    - Vector Search
+    - Semantic Retrieval
+
+  quality:
+    - LLM Evaluation
+    - Hallucination Analysis
+    - Tracing & Observability
+    - Cost & Latency Optimization
+```
+
+<sub>Building intelligent applications with reliable, testable and maintainable AI systems.</sub>
 ---
 
 ## `07` &nbsp;/&nbsp; SIGNAL
