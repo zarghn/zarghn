@@ -10,8 +10,6 @@
 
 [![Telegram](https://img.shields.io/badge/TELEGRAM-0d0d0d?style=flat-square&logo=telegram&logoColor=c0392b&labelColor=0d0d0d&color=c0392b)](https://t.me/zar_ghn1)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0d0d0d?style=flat-square&logo=linkedin&logoColor=c0392b&labelColor=0d0d0d&color=c0392b)](https://www.linkedin.com/in/zarghn)
-[![TikTok](https://img.shields.io/badge/TIKTOK-0d0d0d?style=flat-square&logo=tiktok&logoColor=c0392b&labelColor=0d0d0d&color=c0392b)](https://www.tiktok.com/@zar_ghn)
-[![GitHub](https://img.shields.io/badge/GITHUB-0d0d0d?style=flat-square&logo=github&logoColor=c0392b&labelColor=0d0d0d&color=c0392b)](https://github.com/zarghn)
 
 </div>
 
